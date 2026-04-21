@@ -48,7 +48,7 @@ function getByUserID($user_id, $limit = 20)
         $sql = "";
         $sql = "SELECT 
                     tweets.id, 
-                    users.display_name, 
+                    users.display_name, tete 
                     users.account_name,
                     tweets.message, 
                     tweets.created_at
